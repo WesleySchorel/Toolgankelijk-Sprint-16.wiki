@@ -1,1 +1,1 @@
-Tijdens de kampuursessie op 29 november hebben wij met z'n allen gesproken over wat er nou goed ging en beter kon voor de volgende keer.
+Tijdens de kampuursessie van 29 november hebben wij met onze teamleden gesproken over de voortgang van onze huidige sprint, verder heeft ieder teamlid gesproken over zijn voortgang binnen deze sprint. Tot slot hebben wij besproken wat er nou goed ging en wat er beter kon in de komende sprints voor bijvoorbeeld onze samenwerking.
