@@ -1,1 +1,5 @@
 Tijdens de kampuursessie van 29 november hebben wij met onze teamleden gesproken over de voortgang van onze huidige sprint, verder heeft ieder teamlid verteld over zijn voortgang binnen deze sprint. Tot slot hebben wij besproken wat er nou goed ging en wat er beter kon in deze sprint.
+
+Als eerst hebben wij gekeken naar ieder teamlids component, verder hebben wij gekeken of het gelukt is om de componenten te combineren tot 1 geheel project. We kwamen later erachter dat we problemen hadden met de page loading voor sommige componenten (we zitten hier nog aan te werken).
+
+Tot slot vonden wij de samenwerking goed gaan, we willen wel voor de volgende keer actiever bezig zijn met het combineren van de componenten. Door de drukke weken zijn we wat later begonnen met het combineren van de componenten tot 1 product + de library waaraan we nog werken.
