@@ -1,0 +1,1 @@
+Tijdens de kampuursessie op 29 november hebben wij met z'n allen gesproken over wat er nou goed ging en beter kon voor de volgende keer.
