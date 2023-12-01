@@ -3,3 +3,14 @@ Tijdens de kampuursessie van 29 november hebben wij met onze teamleden gesproken
 Als eerst hebben wij gekeken naar ieder teamlids component, verder hebben wij gekeken of het gelukt is om de componenten te combineren tot 1 geheel project. We kwamen later erachter dat we problemen hadden met de page loading voor sommige componenten (we zitten hier nog aan te werken).
 
 Tot slot vonden wij de samenwerking goed gaan, we willen wel voor de volgende keer actiever bezig zijn met het combineren van de componenten. Door de drukke weken zijn we wat later begonnen met het combineren van de componenten tot 1 product + de library waaraan we nog werken.
+
+## Hoe ging de samenwerking?
+
+## Hoe hebben jullie de samenwerking georganiseerd?
+
+## Hoe hebben jullie taken verdeeld?
+Wij hebben aan het begin van de sprint een planning poker gedaan en hier 
+
+
+## Wat heb je gedaan toen een taak klaar was?
+We zijn meerdere uitdagingen aangegaan zoals het gebruiken van de NPM Library.
