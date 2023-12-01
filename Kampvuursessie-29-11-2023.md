@@ -1,4 +1,11 @@
 # Campfire sessie
+Tijdens de kampuursessie van 29 november hebben wij met onze teamleden gesproken over de voortgang van onze huidige sprint, verder heeft ieder teamlid verteld over zijn voortgang binnen deze sprint. Tot slot hebben wij besproken wat er nou goed ging en wat er beter kon.
+
+Als eerst hebben wij gekeken naar ieder teamlids component, verder hebben wij gekeken of het gelukt is om de componenten te combineren tot 1 geheel project. We kwamen later erachter dat we problemen hadden met de page loading voor sommige componenten (we zitten hier nog aan te werken).
+
+Tot slot vonden wij de samenwerking goed gaan, we willen wel voor de volgende keer actiever bezig zijn met het combineren van de componenten. Door de drukke weken zijn we wat later begonnen met het combineren van de componenten tot 1 product + de library waaraan we nog werken.
+
+
 ## Hoe ging de samenwerking?
 De samenwerking was er niet echt heel erg op het begin omdat wij individuel moesten beginnen met het maken van een component. Toen iedereen hun component af had zijn wij weer samengekomen om te laten zien wat wij hebben gemaakt en te kijken of deze taken voldaan zijn. Vanaf hier zijn wij echt begonnen met het samenwerken, wij hebben verder taken verdeeld en gekeken naar die punten die wij wouden behandelen deze sprint. Dit is goed verlopen en heeft veel geholpen met de rest van het project. Wij hebben hier ook gewerkt aan het projectboard waar wij planning poker hebben gedaan en must have's en should have's hebben genoteerd. Verder in het project hadden wij alleen klein beetje moeite met communicatie waardoor op het einde van de sprint alles een beetje ophoopde en wij het op het einde dus een beetje druk kregen. Voor de rest zijn er niet veel problemen geweest wat betreft de samenwerking.
 
