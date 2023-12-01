@@ -1,0 +1,4 @@
+Op 30 oktober hebben we een Sprint Review gehouden met de opdrachtgevers, namelijk Judith, Willeke en Elisa. Tijdens deze review hebben we de actuele status van ons project/website besproken om eventuele verbeterpunten te bekijken. Ook hebben we gekeken of er nog nieuwe functionaliteiten zijn die we kunnen implementeren gedurende de laatste twee sprints. Op deze manier heb ik de belanghebbenden geïnformeerd over de voortgang.
+
+## Mijn component
+Nadat we aan onze opdrachtgevers de website hebben laten zien heb ik nog een toelichting gegeven over het component dat ik had gemaakt. https://toolgankelijk-component.netlify.app/ Op deze manier heb ik verantwoordelijkheid genomen voor mijn eigen resultaten. 
