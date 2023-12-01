@@ -17,4 +17,6 @@ Wij zijn de analyse fase begonnen door de eerste 5 componenten te verdelen onder
 
 ## Wat heb je gedaan toen een taak klaar was?
 Wij waren bezig met het maken van een NPM library wat ervoor zorgde dat alles op het einde wat langer duurde. Dit veroorzaakte dus dat sommige wat langer bezig waren dan de andere omdat die nog wat moeite hadden met het gebruiken van de NPM library. De gene die dan eerder klaar waren met de taken die wij hadden verdeeld op het begin hebben de andere geholpen door te vertellen hoe de NPM library werkt en hoe je deze bijvoorbeeld zou kunnen updaten met een nieuw component. Hierdoor zijn we 1 dag langer gebleven om iedereen te kunnen helpen tot alles af is.
+![image](https://github.com/WesleySchorel/Toolgankelijk-Sprint-16/assets/112857487/0c5e4e49-4598-42fe-b9ed-05b6bb5c8f4a)
+
 
