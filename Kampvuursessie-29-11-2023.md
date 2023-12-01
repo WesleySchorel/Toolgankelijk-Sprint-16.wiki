@@ -9,7 +9,7 @@ Tot slot vonden wij de samenwerking goed gaan, we willen wel voor de volgende ke
 ## Hoe hebben jullie de samenwerking georganiseerd?
 
 ## Hoe hebben jullie taken verdeeld?
-Wij hebben aan het begin van de sprint een planning poker gedaan en hier 
+Wij hebben aan het begin van de sprint de taken en componenten verdeeld en daarna hebben we de taken in het projectboard gezet en de tijdduur ingeschat met planning poker.
 
 
 ## Wat heb je gedaan toen een taak klaar was?
