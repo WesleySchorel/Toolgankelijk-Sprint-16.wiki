@@ -5,6 +5,7 @@ Als eerst hebben wij gekeken naar ieder teamlids component, verder hebben wij ge
 Tot slot vonden wij de samenwerking goed gaan, we willen wel voor de volgende keer actiever bezig zijn met het combineren van de componenten. Door de drukke weken zijn we wat later begonnen met het combineren van de componenten tot 1 product + de library waaraan we nog werken.
 
 ## Hoe ging de samenwerking?
+Wij hebben de kampvuursessie onze sterke punten en zwakke punten afgelopen sprint besproken. 
 
 ## Hoe hebben jullie de samenwerking georganiseerd?
 
