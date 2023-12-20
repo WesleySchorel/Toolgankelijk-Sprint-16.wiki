@@ -1,3 +1,16 @@
+Voor de analyse fase heb ik samen met mijn team van Vervoerregio Amsterdam gekeken naar wat voor componenten wij hebben op onze huidige website. Zo kwamen er wij eigenlijk achter dat we een aantal componenten hadden namelijk:
+
+* Navigatie (Tom)
+* Partners container (Tolga)
+* Principe container (Wesley)
+* Formulier (Daan)
+* Checklist (Rick)
+
+Dit waren de grootste componenten die wij hadden gevonden die interactie hadden en wij konden gaan uitwerken door middel van een breakdown schets en vervolgens met Sveltekit te gaan developen in een component. Als conclusie kwam eruit dat ik het checklist component ging maken van de website. 
+
+## Atomic design
+
+Samen met mijn groepje had ik overlegt of wij Atomic design wouden gaan toepassen maar kwamen tot de conclusie dat het voor nu nog overbodig was maar wanneer wij tijd over hebben in de toekomst wij dit wel willen gaan toepassen op onze website.
 
 ## Projectboard
 In het projectboard houden wij onze voortgang en planning in bij. We hebben een backlog met alle dingen die op de website moeten komen. Een to do, in progress en done. We delen ons projectboard in met stories en hierin staan een paar taken genoteerd die je kan afvinken. Dit zijn issues en kan je oplossen. Voor elke issue hebben wij er vervolgens bijgezet in welke fase van de Development Lifecycle dit moet worden opgepakt. Dit is de link naar ons projectboard: https://github.com/users/WesleySchorel/projects/14/views/1
