@@ -37,7 +37,7 @@ We houden elke schooldag een standup. We vertellen hier kort aan elkaar wat we h
 
 ### Partners/URLS toevoegen en bewerken 
 
-In de sprint review hebben wij het wel gehad over hoe we de functionaliteit voor het toevoegen en aanpassen van Partners/URLs gingen doen. Een optie wat de opdrachtgevers nog steeds fijn zouden vinden is de sitemap import functie. Het probleem met de sitemaps voor een toolboard is dat het toolboard altijd up-to-date moet zijn en door middel van sitemaps kan dat niet altijd aangezien dan eerst de sitemap geupdate moet worden. Een aantal issues zijn:
+In de sprint review hebben wij het gehad over hoe we de functionaliteit voor het toevoegen en aanpassen van Partners/URLs gingen doen. Een optie wat de opdrachtgevers nog steeds fijn zouden vinden is de sitemap import functie. Het probleem met de sitemaps voor een toolboard is dat het toolboard altijd up-to-date moet zijn en door middel van sitemaps kan dat niet altijd aangezien dan eerst de sitemap geupdate moet worden. Een aantal issues zijn:
 
 * Sitemaps zijn niet altijd up-to-date
 * Sommige bedrijven/partners hebben geen sitemap
